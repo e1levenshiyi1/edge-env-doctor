@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edge-env-doctor"
+version = "0.1.0"
+description = "Edge AI device (Jetson) environment self-check CLI with zero third-party dependencies"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+edge-env-doctor = "edge_env_doctor.cli:main"
+
+[tool.setuptools]
+packages = ["edge_env_doctor"]
